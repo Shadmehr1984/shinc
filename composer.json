@@ -1,0 +1,17 @@
+{
+    "name": "shadmehr/shinc",
+    "description": "a simple enc and dec for my usecases",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Shadmehr\\Shinc\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "shadmehr1984"
+        }
+    ],
+    "require": {}
+}
